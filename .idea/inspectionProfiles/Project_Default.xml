@@ -1,0 +1,57 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="anyio" />
+          <option value="certifi" />
+          <option value="h11" />
+          <option value="httpcore" />
+          <option value="httpx" />
+          <option value="idna" />
+          <option value="python-telegram-bot" />
+          <option value="sniffio" />
+          <option value="aiogram" />
+          <option value="aiohttp" />
+          <option value="aiosignal" />
+          <option value="async-timeout" />
+          <option value="attrs" />
+          <option value="babel" />
+          <option value="charset-normalizer" />
+          <option value="frozenlist" />
+          <option value="magic-filter" />
+          <option value="multidict" />
+          <option value="propcache" />
+          <option value="pytz" />
+          <option value="yarl" />
+          <option value="appdirs" />
+          <option value="asgiref" />
+          <option value="distlib" />
+          <option value="Django" />
+          <option value="django-mathfilters" />
+          <option value="filelock" />
+          <option value="Pillow" />
+          <option value="pipenv" />
+          <option value="platformdirs" />
+          <option value="psycopg2-binary" />
+          <option value="six" />
+          <option value="sqlparse" />
+          <option value="typing-extensions" />
+          <option value="tzdata" />
+          <option value="virtualenv" />
+          <option value="virtualenv-clone" />
+          <option value="zipp" />
+          <option value="gunicorn" />
+        </list>
+      </option>
+    </inspection_tool>
+    <inspection_tool class="PyUnresolvedReferencesInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredIdentifiers">
+        <list>
+          <option value="aiogram.executor" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>
